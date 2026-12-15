@@ -811,6 +811,65 @@
    "subtitle": "",
    "poster": "",
    "notes": []
+  },
+  {
+   "slug": "austrian-doctors",
+   "old": "austrian-doctors",
+   "title": "AUSTRIAN DOCTORS – KENIA",
+   "category": "IMAGEDOKUMENTARFILM",
+   "cover": "ad-kenia-eroret-schulweg.jpg",
+   "meta": "IMAGEDOKUMENTARFILM 20min + 13min KE 2025",
+   "videos": [
+    {
+     "type": "youtube",
+     "id": "YvjWOyQGC5E"
+    },
+    {
+     "type": "youtube",
+     "id": "HE4RbNL4opY"
+    }
+   ],
+   "videoTitles": [
+    "MAA ERORET SCHOOL – Bildung & Zukunft für Massai-Kinder",
+    "Unsere Projekte in Awasi, Kenia"
+   ],
+   "images": [
+    "ad-kenia-eroret-massai.jpg",
+    "ad-kenia-eroret-schueler.jpg",
+    "ad-kenia-awasi-vorschule.jpg",
+    "ad-kenia-awasi-kinder.jpg",
+    "ad-kenia-eroret-abend.jpg",
+    "ad-kenia-eroret-internat.jpg",
+    "ad-kenia-awasi-weg.jpg"
+   ],
+   "description": [
+    "Zwei Filme für die Salzburger Hilfsorganisation Austrian Doctors, die gemeinsam mit lokalen Partnern seit 2017 Bildungs-, Gesundheits- und Wasserprojekte in Kenia unterstützt.",
+    "MAA ERORET SCHOOL begleitet eine Schule für rund 300 Massai-Kinder in Loodoriak, Kajiado West. Die Kinder bekommen täglich ein warmes Mittagessen, der Unterricht bewahrt die Massai-Kultur. 2025 wurde ein Internat eröffnet, damit Mädchen mit stundenlangem Schulweg sicher zur Schule gehen können. Dazu kommen ein Brunnen, Gemüseanbau, Aufforstung und Workshops zu Kinderrechten, Gesundheit und gegen Genitalverstümmelung.",
+    "AWASI zeigt die Vorschule für rund 80 Kinder und das Community Center im Westen Kenias: zwei Mahlzeiten am Tag, teils aus eigenem Anbau, ein solarbetriebener Brunnen für die ganze Gemeinde, Weiterbildung für Erwachsene, monatliche Medical Camps und Workshops zu Familienplanung, Kinderrechten und HIV."
+   ],
+   "credits": [
+    [
+     "Ein Film von",
+     "DANIEL SAMER & DAVID GROß"
+    ],
+    [
+     "Kamera",
+     "DANIEL SAMER"
+    ],
+    [
+     "Musik",
+     "SIGRID CAECILIA LIKAR"
+    ],
+    [
+     "Im Auftrag von",
+     "AUSTRIAN DOCTORS"
+    ]
+   ],
+   "awards": [],
+   "subtitle": "Bildung, Gesundheit und Wasser für Kenia",
+   "poster": "",
+   "awardsTitle": "Festivals & Preise",
+   "notes": []
   }
  ],
  "more": [
