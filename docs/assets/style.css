@@ -170,7 +170,11 @@ p { margin: 0 0 1.1em; }
 .awards li span { color: var(--muted); }
 .episodes { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 0 32px; }
 .episodes li { border-top: 1px solid var(--line); }
-.episodes a { display: block; padding: 20px 0 24px; }
+.episodes a { display: block; padding: 24px 0 28px; }
+.ep-img { position: relative; overflow: hidden; margin-bottom: 18px; background: var(--surface); }
+.ep-img img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; transition: transform .8s var(--ease); }
+.episodes a:hover .ep-img img, .episodes a:focus-visible .ep-img img { transform: scale(1.03); }
+.ep-badge { position: absolute; left: 12px; bottom: 12px; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: #fff; background: rgba(0,0,0,.55); padding: 6px 10px; }
 .episodes h3 { margin: 8px 0 8px; font-size: 18px; font-weight: 500; letter-spacing: .02em; }
 .episodes p { margin: 0 0 14px; font-size: 14px; color: var(--muted); line-height: 1.6; }
 .ep-cta { font-size: 13px; letter-spacing: .04em; border-bottom: 1px solid var(--line); padding-bottom: 2px; transition: border-color .3s; }

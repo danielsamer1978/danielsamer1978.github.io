@@ -250,6 +250,7 @@ def build_projects():
         links = ""
         if p.get("links"):
             lis = "".join(f'''<li class="reveal"><a href="{E(l["url"])}" target="_blank" rel="noopener">
+  {('<div class="ep-img">' + img(l["image"], l["title"] + ", Kamera: Daniel Samer", "(max-width:700px) 100vw, 50vw") + '<span class="ep-badge">ARD Mediathek ↗</span></div>') if l.get("image") else ""}
   <div class="eyebrow">{E(l["meta"])}</div><h3>{E(l["title"])}</h3><p>{E(l["text"])}</p>
   <span class="ep-cta">{E(l.get("cta", "Ansehen"))} ↗</span></a></li>''' for l in p["links"])
             links = f'''<section class="section" style="padding-top:0"><div class="wrap"><div class="eyebrow reveal" style="margin-bottom:16px">{E(p.get("linksTitle", "Filme"))}</div>
