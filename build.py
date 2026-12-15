@@ -243,7 +243,7 @@ def build_projects():
             n = len(stills_src)
             for j, s in enumerate(stills_src):
                 w, h = dims(f"/img/thumb/{s}")
-                wide = (n % 2 == 1 and j == 0) or (w / h > 2.0)
+                wide = not p.get("stillsEqual") and ((n % 2 == 1 and j == 0) or (w / h > 2.0))
                 figs.append(f'<figure class="reveal{" wide" if wide else ""}" data-full="/img/full/{s}" tabindex="0" role="button" aria-label="Bild vergrößern">{img(s, still_alt, "(max-width:600px) 100vw, " + ("100vw" if wide else "50vw"))}</figure>')
             stills = f'<section class="section" style="padding-top:0"><div class="wrap"><div class="stills" data-gallery>{"".join(figs)}</div></div></section>'
         # Filme, die nur als Link verfügbar sind (z. B. ARD Mediathek, nicht einbettbar)

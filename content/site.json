@@ -135,13 +135,20 @@
    "meta": "DOKUMENTATION 6 x 45min D 2022–2026",
    "videos": [],
    "images": [
-    "uuh-still-kloster.jpg",
-    "uuh_leben_mit_einem__denkmal-1aca09.jpg",
-    "uuh-still-gewaechshaus.jpg",
-    "uuh01-c1d699.jpg",
-    "uuh-still-reitturnier.jpg",
-    "uuh-still-streuobst.jpg",
-    "uuh-still-gaertnerei.jpg"
+    "uuh169-kloster-70.jpg",
+    "uuh169-leben-mit-einem-denkmal.jpg",
+    "uuh169-denkmal-430.jpg",
+    "uuh169-gaertner-1710.jpg",
+    "uuh169-kloster-310.jpg",
+    "uuh169-gleis11-270.jpg",
+    "uuh169-ernte-2150.jpg",
+    "uuh169-sport-2390.jpg",
+    "uuh169-kloster-2110.jpg",
+    "uuh169-gleis11-2190.jpg",
+    "uuh169-ernte-1550.jpg",
+    "uuh169-sport-830.jpg",
+    "uuh169-gaertner-1830.jpg",
+    "uuh169-sport-1430.jpg"
    ],
    "description": [
     "UNTER UNSEREM HIMMEL ist die Dokumentarreihe des Bayerischen Fernsehens über Land und Leute in Bayern: über besondere Orte, alte Traditionen und die Menschen, die sie lebendig halten. Seit 2022 sind dafür sechs Filme mit den Autorinnen Sybille Krafft und Miriam Märk entstanden.",
@@ -224,7 +231,8 @@
      "cta": "In der ARD Mediathek ansehen",
      "image": "uuh-gaertnereien.jpg"
     }
-   ]
+   ],
+   "stillsEqual": true
   },
   {
    "slug": "twin-towns",
