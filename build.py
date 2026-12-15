@@ -246,6 +246,14 @@ def build_projects():
                 wide = (n % 2 == 1 and j == 0) or (w / h > 2.0)
                 figs.append(f'<figure class="reveal{" wide" if wide else ""}" data-full="/img/full/{s}" tabindex="0" role="button" aria-label="Bild vergrößern">{img(s, still_alt, "(max-width:600px) 100vw, " + ("100vw" if wide else "50vw"))}</figure>')
             stills = f'<section class="section" style="padding-top:0"><div class="wrap"><div class="stills" data-gallery>{"".join(figs)}</div></div></section>'
+        # Filme, die nur als Link verfügbar sind (z. B. ARD Mediathek, nicht einbettbar)
+        links = ""
+        if p.get("links"):
+            lis = "".join(f'''<li class="reveal"><a href="{E(l["url"])}" target="_blank" rel="noopener">
+  <div class="eyebrow">{E(l["meta"])}</div><h3>{E(l["title"])}</h3><p>{E(l["text"])}</p>
+  <span class="ep-cta">{E(l.get("cta", "Ansehen"))} ↗</span></a></li>''' for l in p["links"])
+            links = f'''<section class="section" style="padding-top:0"><div class="wrap"><div class="eyebrow reveal" style="margin-bottom:16px">{E(p.get("linksTitle", "Filme"))}</div>
+<ul class="episodes">{lis}</ul></div></section>'''
         poster = ""
         if p.get("poster"):
             poster = f'''<section class="section" style="padding-top:0"><div class="wrap"><div class="eyebrow" style="margin-bottom:16px">Plakat</div>
@@ -274,6 +282,7 @@ def build_projects():
   </div>
 </section>
 {vids}
+{links}
 {stills}
 {poster}
 <div class="wrap"><nav class="pager">

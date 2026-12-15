@@ -132,7 +132,7 @@
    "title": "UNTER UNSEREM HIMMEL",
    "category": "DOKUMENTATION",
    "cover": "uuh06-e79cc4.jpg",
-   "meta": "DOKUMENTATION 45MIN D",
+   "meta": "DOKUMENTATION 4 x 45min D 2023–2025",
    "videos": [],
    "images": [
     "uuh_leben_mit_einem__denkmal-1aca09.jpg",
@@ -142,12 +142,13 @@
     "uuh05-661cb7.jpg"
    ],
    "description": [
-    "In Bayern stehen derzeit rund 110.000 Bauwerke unter Denkmalschutz. Zu verdanken ist dies einem Gesetz, das am 25. Juni 1973 verabschiedet wurde. Diese Sendung stellt fünf historische Anwesen vor, die Mut zum Denkmal machen."
+    "In Bayern stehen derzeit rund 110.000 Bauwerke unter Denkmalschutz. Zu verdanken ist dies einem Gesetz, das am 25. Juni 1973 verabschiedet wurde. Diese Sendung stellt fünf historische Anwesen vor, die Mut zum Denkmal machen.",
+    "Für die BR-Reihe UNTER UNSEREM HIMMEL sind mit Sybille Krafft vier Filme entstanden: zwei Folgen von „Leben mit einem Denkmal“ und zwei Folgen von „Damals“, die heutige Geschichten aus Bayern mit Archivaufnahmen aus den 1950er- und 60er-Jahren verbinden."
    ],
    "credits": [
     [
      "Regie",
-     "DR. SYBILLE KRAFFT"
+     "SYBILLE KRAFFT"
     ],
     [
      "Kamera",
@@ -155,7 +156,11 @@
     ],
     [
      "Ton",
-     "TIM HÖFER"
+     "TIM HÖFER · ANDREAS GOLDBRUNNER"
+    ],
+    [
+     "Schnitt",
+     "BIRGIT SAHIN · MIRIAM MÄRK"
     ],
     [
      "Sender",
@@ -163,10 +168,41 @@
     ]
    ],
    "awards": [],
-   "subtitle": "Leben mit einem Denkmal",
+   "subtitle": "Leben mit einem Denkmal · Damals",
    "poster": "",
    "awardsTitle": "Festivals & Preise",
-   "notes": []
+   "notes": [],
+   "linksTitle": "Die Filme in der ARD Mediathek",
+   "links": [
+    {
+     "title": "Leben mit einem Denkmal – Erfolgsgeschichten",
+     "meta": "BR 2023 · 43 min",
+     "text": "50 Jahre Denkmalschutzgesetz: fünf gerettete Anwesen, von der Schlossgemeinschaft bei Aichach bis zum Vierseithof in Vilsbiburg.",
+     "url": "https://www.ardmediathek.de/video/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAyMldPMDIxMjE0QTA",
+     "cta": "In der ARD Mediathek ansehen"
+    },
+    {
+     "title": "Leben mit einem Denkmal – Kloster- und Kirchengeschichten",
+     "meta": "BR 2025 · 43 min",
+     "text": "Neues Leben in alten Klöstern und Kirchen: Familien im Kapuzinerkloster, eine Ferienwohnung in einer Kirche, eine Kulturkapelle in Passau.",
+     "url": "https://www.ardmediathek.de/video/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAyM1dPMDIyODQzQTA",
+     "cta": "In der ARD Mediathek ansehen"
+    },
+    {
+     "title": "Damals: Ankunft am Gleis 11 – Gastarbeiter in Bayern",
+     "meta": "BR 2024 · 43 min",
+     "text": "Vier Geschichten über Arbeitsmigration in Nürnberg, Günzburg, München und Augsburg, verbunden mit Archivbildern der 50er- und 60er-Jahre.",
+     "url": "https://www.ardmediathek.de/video/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAyM1dPMDA1MDQ5QTA",
+     "cta": "In der ARD Mediathek ansehen"
+    },
+    {
+     "title": "Damals bei der Ernte",
+     "meta": "BR 2024 · 43 min",
+     "text": "Ernte heute, von Shisha-Tabak bei Schwabach bis zum Weichser Radi, im Vergleich mit Archivaufnahmen der 50er- und 60er-Jahre.",
+     "url": "https://www.ardmediathek.de/video/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAyM1dPMDA1Njg5QTA",
+     "cta": "In der ARD Mediathek ansehen"
+    }
+   ]
   },
   {
    "slug": "twin-towns",
