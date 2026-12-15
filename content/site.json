@@ -132,23 +132,25 @@
    "title": "UNTER UNSEREM HIMMEL",
    "category": "DOKUMENTATION",
    "cover": "uuh06-e79cc4.jpg",
-   "meta": "DOKUMENTATION 4 x 45min D 2023–2025",
+   "meta": "DOKUMENTATION 6 x 45min D 2022–2026",
    "videos": [],
    "images": [
+    "uuh-still-kloster.jpg",
     "uuh_leben_mit_einem__denkmal-1aca09.jpg",
+    "uuh-still-gewaechshaus.jpg",
     "uuh01-c1d699.jpg",
-    "uuh02-563fc9.jpg",
-    "uuh04-c0627d.jpg",
-    "uuh05-661cb7.jpg"
+    "uuh-still-reitturnier.jpg",
+    "uuh-still-streuobst.jpg",
+    "uuh-still-gaertnerei.jpg"
    ],
    "description": [
-    "In Bayern stehen derzeit rund 110.000 Bauwerke unter Denkmalschutz. Zu verdanken ist dies einem Gesetz, das am 25. Juni 1973 verabschiedet wurde. Diese Sendung stellt fünf historische Anwesen vor, die Mut zum Denkmal machen.",
-    "Für die BR-Reihe UNTER UNSEREM HIMMEL sind mit Sybille Krafft vier Filme entstanden: zwei Folgen von „Leben mit einem Denkmal“ und zwei Folgen von „Damals“, die heutige Geschichten aus Bayern mit Archivaufnahmen aus den 1950er- und 60er-Jahren verbinden."
+    "UNTER UNSEREM HIMMEL ist die Dokumentarreihe des Bayerischen Fernsehens über Land und Leute in Bayern: über besondere Orte, alte Traditionen und die Menschen, die sie lebendig halten. Seit 2022 sind dafür sechs Filme mit den Autorinnen Sybille Krafft und Miriam Märk entstanden.",
+    "Die Themen reichen von historischen Gebäuden, die mit neuem Leben gefüllt werden („Leben mit einem Denkmal“), über Gastarbeiter und Erntezeit im Spiegel alter Archivbilder („Damals“) bis zu den letzten Gärtnereien mitten in München."
    ],
    "credits": [
     [
      "Regie",
-     "SYBILLE KRAFFT"
+     "SYBILLE KRAFFT · MIRIAM MÄRK"
     ],
     [
      "Kamera",
@@ -156,11 +158,11 @@
     ],
     [
      "Ton",
-     "TIM HÖFER · ANDREAS GOLDBRUNNER"
+     "TIM HÖFER · ANDREAS GOLDBRUNNER · NINA VON ESSEN · LORENZ KAINZ · MARKUS HABRYKA"
     ],
     [
      "Schnitt",
-     "BIRGIT SAHIN · MIRIAM MÄRK"
+     "BIRGIT SAHIN · MIRIAM MÄRK · CHRISTOPH HUTTERER"
     ],
     [
      "Sender",
@@ -168,19 +170,19 @@
     ]
    ],
    "awards": [],
-   "subtitle": "Leben mit einem Denkmal · Damals",
+   "subtitle": "Dokumentarreihe im BR Fernsehen",
    "poster": "",
    "awardsTitle": "Festivals & Preise",
    "notes": [],
    "linksTitle": "Die Filme in der ARD Mediathek",
    "links": [
     {
-     "title": "Leben mit einem Denkmal – Erfolgsgeschichten",
-     "meta": "BR 2023 · 43 min",
-     "text": "50 Jahre Denkmalschutzgesetz: fünf gerettete Anwesen, von der Schlossgemeinschaft bei Aichach bis zum Vierseithof in Vilsbiburg.",
-     "url": "https://www.ardmediathek.de/video/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAyMldPMDIxMjE0QTA",
+     "title": "Sportvereine und ihr Denkmal – Von Tribünen, Toren und Turnieren",
+     "meta": "BR 2026 · 43 min",
+     "text": "Ein Turniergebäude der Segelflieger in Bad Kissingen, die Holztribüne des FC Bayern Hof und das Bootshaus der Münchner Ruderer am Starnberger See.",
+     "url": "https://www.ardmediathek.de/video/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAyNFdPMDEwOTEwQTA",
      "cta": "In der ARD Mediathek ansehen",
-     "image": "uuh-erfolgsgeschichten.jpg"
+     "image": "uuh-sportvereine.jpg"
     },
     {
      "title": "Leben mit einem Denkmal – Kloster- und Kirchengeschichten",
@@ -191,6 +193,14 @@
      "image": "uuh-kloster.jpg"
     },
     {
+     "title": "Damals bei der Ernte",
+     "meta": "BR 2024 · 43 min",
+     "text": "Ernte heute, von Shisha-Tabak bei Schwabach bis zum Weichser Radi, im Vergleich mit Archivaufnahmen der 50er- und 60er-Jahre.",
+     "url": "https://www.ardmediathek.de/video/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAyM1dPMDA1Njg5QTA",
+     "cta": "In der ARD Mediathek ansehen",
+     "image": "uuh-ernte.jpg"
+    },
+    {
      "title": "Damals: Ankunft am Gleis 11 – Gastarbeiter in Bayern",
      "meta": "BR 2024 · 43 min",
      "text": "Vier Geschichten über Arbeitsmigration in Nürnberg, Günzburg, München und Augsburg, verbunden mit Archivbildern der 50er- und 60er-Jahre.",
@@ -199,12 +209,20 @@
      "image": "uuh-gleis11.jpg"
     },
     {
-     "title": "Damals bei der Ernte",
-     "meta": "BR 2024 · 43 min",
-     "text": "Ernte heute, von Shisha-Tabak bei Schwabach bis zum Weichser Radi, im Vergleich mit Archivaufnahmen der 50er- und 60er-Jahre.",
-     "url": "https://www.ardmediathek.de/video/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAyM1dPMDA1Njg5QTA",
+     "title": "Leben mit einem Denkmal – Erfolgsgeschichten",
+     "meta": "BR 2023 · 43 min",
+     "text": "50 Jahre Denkmalschutzgesetz: fünf gerettete Anwesen, von der Schlossgemeinschaft bei Aichach bis zum Vierseithof in Vilsbiburg.",
+     "url": "https://www.ardmediathek.de/video/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAyMldPMDIxMjE0QTA",
      "cta": "In der ARD Mediathek ansehen",
-     "image": "uuh-ernte.jpg"
+     "image": "uuh-erfolgsgeschichten.jpg"
+    },
+    {
+     "title": "Münchner Gärtnereien",
+     "meta": "BR 2022 · 43 min",
+     "text": "Gärtnerfamilien, die mitten in der Stadt durchhalten: in Schwabing, Denning, Harlaching und am Tierpark, zwischen Tradition und Neubaudruck.",
+     "url": "https://www.ardmediathek.de/video/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAyMVdPMDI5Mjg3QTA",
+     "cta": "In der ARD Mediathek ansehen",
+     "image": "uuh-gaertnereien.jpg"
     }
    ]
   },
