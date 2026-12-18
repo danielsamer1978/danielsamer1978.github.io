@@ -621,6 +621,90 @@
    "notes": []
   },
   {
+   "slug": "refugee-tv",
+   "old": "refugee-tv",
+   "title": "REFUGEE.TV",
+   "category": "TV-MAGAZIN / REPORTAGE",
+   "cover": "rtv-alpbach-liegestuehle.jpg",
+   "meta": "TV-MAGAZIN / REPORTAGE 2 Magazine + Reportagen AT 2015–2017",
+   "videos": [
+    {
+     "type": "youtube",
+     "id": "aEjCIJsgm0M"
+    },
+    {
+     "type": "youtube",
+     "id": "ihX1-pWe9DI"
+    },
+    {
+     "type": "youtube",
+     "id": "6wmD5qCwoaY"
+    },
+    {
+     "type": "youtube",
+     "id": "oMmXRThHjNA"
+    }
+   ],
+   "videoTitles": [
+    "Refugee-Heimatfilm – Europäisches Forum Alpbach (2017)",
+    "First Magazine – Thema Angst (2016)",
+    "Second Magazine – Thema Selbstvertrauen (2016)",
+    "First Report – Grenze Salzburg–Freilassing (2015)"
+   ],
+   "images": [
+    "rtv-alpbach-reporter.jpg",
+    "rtv-freilassing-tanz.jpg",
+    "rtv-salzburg-wg.jpg",
+    "rtv-alpbach-tanz.jpg",
+    "rtv-freilassing-kinder.jpg",
+    "rtv-alpbach-stand.jpg"
+   ],
+   "stillsEqual": true,
+   "description": [
+    "refugee.tv war die erste Fernsehsendung in Europa, die von Geflüchteten selbst gemacht wurde. Reporterinnen und Reporter aus Syrien, dem Irak, Afghanistan, Somalia und Nigeria, viele von ihnen schon in ihrer Heimat Journalisten oder Filmemacher, zeigen in Magazinen und Reportagen aus Salzburg und Wien ihren Blick auf Europa: nicht Krise, sondern Chance, mit Humor und Neugier statt Angst.",
+    "Initiiert hat das Projekt der österreichische Filmemacher David Groß, unterstützt von einem deutsch-österreichischen Filmteam. Daniel Samer stand als Kameramann und Director of Photography an der Seite der Reporter: vom ersten Bericht an der Grenze Salzburg–Freilassing 2015 über die Magazine bis zum Refugee-Heimatfilm beim Europäischen Forum Alpbach, mit Sebastian Kurz und Ulrike Lunacek."
+   ],
+   "credits": [
+    [
+     "Idee & Regie",
+     "DAVID GROß"
+    ],
+    [
+     "Kamera / DOP",
+     "DANIEL SAMER"
+    ],
+    [
+     "Kamera",
+     "FATHI GANIM · NEWTON IDEMUDIA"
+    ],
+    [
+     "Moderation",
+     "OLIVIA CHRISTOPHER · ROULA MAHMOUD"
+    ],
+    [
+     "Reporter",
+     "AYAD SALIM · ARMAN NIAMAT ULLAH · SAID MOHAMED · SOBHI AKSH"
+    ],
+    [
+     "Schnitt & Ton",
+     "MARTIN HASENÖHRL"
+    ],
+    [
+     "Musik",
+     "SIGRID LIKAR"
+    ],
+    [
+     "Produktion",
+     "DAVID GROß · MARTIN HASENÖHRL · DANIEL SAMER"
+    ]
+   ],
+   "awards": [],
+   "subtitle": "Die erste TV-Sendung von Geflüchteten in Europa",
+   "poster": "",
+   "awardsTitle": "Festivals & Preise",
+   "notes": []
+  },
+  {
    "slug": "die-haelfte-der-stadt",
    "old": "die-hlfte-der-stadt",
    "title": "DIE HÄLFTE DER STADT",

@@ -291,10 +291,10 @@ def build_projects():
   <a href="/{nxt["slug"]}/"><div class="eyebrow">Nächstes Projekt →</div><h3>{E(nxt["title"])}</h3></a>
 </nav></div>'''
         intro = p["description"][0] if p["description"] else ""
-        cat = p["category"].title().replace("Arte", "ARTE")
+        cat = p["category"].title().replace("Arte", "ARTE").replace("Tv-", "TV-")
         desc = f"Kamera: Daniel Samer. {p['title']} ({cat}). {intro}"
         desc = desc[:157].rsplit(" ", 1)[0] + "…" if len(desc) > 160 else desc
-        title = f"{p['title'].title()} – {cat} | Kamera: Daniel Samer"
+        title = f"{p['title'].title().replace('.Tv', '.tv')} – {cat} | Kamera: Daniel Samer"
         roles = {"Regie": "director", "Produktion": "productionCompany", "Produktionsfirma": "productionCompany"}
         work = {"@context": "https://schema.org", "@type": "Movie" if "FILM" in p["category"] else "CreativeWork",
                 "name": p["title"], "genre": p["category"].title(), "description": intro,
