@@ -703,8 +703,9 @@
    "poster": "",
    "awardsTitle": "Festivals & Preise",
    "notes": [],
-   "heroImage": "rtv-alpbach-liegestuehle.jpg",
-   "videosGrid": true
+   "heroImage": "rtv-alpbach-interview.jpg",
+   "videosGrid": true,
+   "focus": "30% 50%"
   },
   {
    "slug": "die-haelfte-der-stadt",
