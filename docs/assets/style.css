@@ -188,6 +188,8 @@ p { margin: 0 0 1.1em; }
 .poster { max-width: 420px; }
 .poster img { cursor: zoom-in; box-shadow: 0 30px 60px -30px rgba(0,0,0,.45); }
 .project-videos { display: grid; gap: clamp(32px, 5vw, 64px); }
+.project-videos.grid2 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 32px; }
+@media (max-width: 700px) { .project-videos.grid2 { grid-template-columns: 1fr; } }
 .pager { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--line); }
 .pager a { padding: clamp(28px, 4vw, 48px) 0; display: block; }
 .pager a + a { text-align: right; border-left: 1px solid var(--line); padding-left: 24px; }

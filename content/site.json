@@ -657,7 +657,7 @@
     "rtv-salzburg-wg.jpg",
     "rtv-alpbach-tanz.jpg",
     "rtv-freilassing-kinder.jpg",
-    "rtv-alpbach-liegestuehle.jpg"
+    "rtv-alpbach-stand.jpg"
    ],
    "stillsEqual": true,
    "description": [
@@ -702,7 +702,9 @@
    "subtitle": "Die erste TV-Sendung von Geflüchteten in Europa",
    "poster": "",
    "awardsTitle": "Festivals & Preise",
-   "notes": []
+   "notes": [],
+   "heroImage": "rtv-alpbach-liegestuehle.jpg",
+   "videosGrid": true
   },
   {
    "slug": "die-haelfte-der-stadt",

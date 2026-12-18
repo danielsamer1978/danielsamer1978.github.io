@@ -215,7 +215,7 @@ def build_projects():
         prev, nxt = ps[i - 1], ps[(i + 1) % len(ps)]
         stills_src = [x for x in p["images"]]
         still_alt = f"{p['title']} – Filmstill, Kamera: Daniel Samer"
-        hero_img = p["cover"]
+        hero_img = p.get("heroImage") or p["cover"]  # "heroImage": anderes Titelbild auf der Projektseite als auf der Kachel
         # Videos
         vids = ""
         if p["videos"]:
@@ -225,7 +225,7 @@ def build_projects():
             for v, t in zip(p["videos"], titles):
                 cap = f'<div class="eyebrow video-title">{E(t)}</div>' if p.get("videoTitles") else ""
                 items.append(f'<div class="reveal">{video_box(v, t, fallback)}{cap}</div>')
-            vids = f'<section class="section" style="padding-top:0"><div class="wrap project-videos">{"".join(items)}</div></section>'
+            vids = f'<section class="section" style="padding-top:0"><div class="wrap project-videos{" grid2" if p.get("videosGrid") else ""}">{"".join(items)}</div></section>'
         # Text + Credits
         sub = f'<p class="subtitle">{E(p["subtitle"])}</p>' if p.get("subtitle") else ""
         lead = "".join(f"<p>{E(t)}</p>" for t in p["description"])
